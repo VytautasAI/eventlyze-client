@@ -6,19 +6,7 @@ This repository contains the frontend for the **Eventlyze - Event Planner & Part
 
 **Server Link** ➡️ [https://eventlyze-server.vercel.app](https://eventlyze-server.vercel.app)
 
-**Backend Repository** ➡️ [https://github.com/rockyhaque/eventlyze-server](https://github.com/rockyhaque/eventlyze-server)
-
-## `Code Storm` Team  Members
-
-| 💼 Name              | 🆔 Student ID   | 📧 Email                                     |
-|----------------------|----------------|----------------------------------------------|
-| Md Rashed Ali        | `WEB8 - 3007`  | [tutorial.rashed@gmail.com](mailto:tutorial.rashed@gmail.com) |
-| OMAR FARUK           | `WEB9 - 2616`  | [faruk2059@gmail.com](mailto:faruk2059@gmail.com) |
-| Rasibul Islam        | `WEB8 - 1136`  | [rasibul179@gmail.com](mailto:rasibul179@gmail.com) |
-| Md Nahiduzzaman      | `WEB9 - 4276`  | [nahiduzzaman964@gmail.com](mailto:nahiduzzaman964@gmail.com) |
-| Md Sakib Al Hasan    | `WEB4 - 2247`  | [mdsakibalhasanprogrammer1@gmail.com](mailto:mdsakibalhasanprogrammer1@gmail.com) |
-| MD Sohel Rana        | `WEB8 - 2867`  | [ranaot56@gmail.com](mailto:ranaot56@gmail.com) |
-| Rakibul Haq Roky     | `WEB8 - 3916`  | [rockyhaque71@gmail.com](mailto:rockyhaque71@gmail.com) |
+**Backend Repository** ➡️ [https://github.com/VytautasAI/eventlyze-server](https://github.com/VytautasAI/eventlyze-server)
 
 ### Admin Credentials
 
@@ -96,7 +84,7 @@ admin123
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/rockyhaque/eventlyze-client.git
+   git clone https://github.com/VytautasAI/eventlyze-client.git
    cd event-planner-frontend
    ```
 
@@ -140,4 +128,4 @@ admin123
 - **Linting & Formatting**: ESLint and Prettier are configured for code consistency. Run `npm run lint` to check for issues.
 
 📬 **Contact**  
-For issues or inquiries, reach out to [Team Eventlyze](mailto:rockyhaque71@gmail.com). Thank you 💜
+For issues or inquiries, reach out to [Team Eventlyze](mailto:vytautasbriauka66@gmail.com). Thank you 💜
